@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class 10 Maths Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">&#10005;</span>
+        <div>
+          <h1>MathsPrep 10</h1>
+          <p>CBSE Class 10 Practice</p>
+        </div>
+      </div>
+      <div class="header-meta" id="header-meta"></div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-title">Chapters</div>
+      <nav id="chapter-nav"></nav>
+      <div class="sidebar-footer">
+        <span id="progress-label">0 / 0 solved</span>
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+    </aside>
+
+    <main class="content" id="main-content">
+
+      <div class="home-screen" id="home-screen">
+        <div class="home-hero">
+          <div class="hero-icon">&#8730;</div>
+          <h2>Welcome to MathsPrep 10</h2>
+          <p>CBSE Board Exam Style Practice &mdash; 75 Questions across 5 Chapters</p>
+        </div>
+        <div class="chapter-cards" id="chapter-cards"></div>
+      </div>
+
+      <div class="chapter-screen hidden" id="chapter-screen">
+        <div class="chapter-header">
+          <button class="back-btn" id="back-btn">&#8592; All Chapters</button>
+          <div class="chapter-title-wrap">
+            <h2 id="chapter-title"></h2>
+            <span class="q-count" id="q-count"></span>
+          </div>
+        </div>
+        <div id="questions-list"></div>
+      </div>
+
+    </main>
+  </div>
+
+  <button class="fab" id="top-btn" title="Back to top" aria-label="Scroll to top">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
